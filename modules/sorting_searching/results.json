@@ -1,0 +1,411 @@
+{
+  "module": "sorting_searching",
+  "seed": 20261218,
+  "python": "3.12.3",
+  "n_large": 200000,
+  "n_naive": 4000,
+  "repeats_best_of": 1,
+  "distributions": [
+    "random",
+    "sorted",
+    "reverse",
+    "few_unique"
+  ],
+  "sorting": {
+    "merge": {
+      "random": {
+        "n": 200000,
+        "seconds": 11.114277,
+        "measured": true
+      },
+      "sorted": {
+        "n": 200000,
+        "seconds": 8.875008,
+        "measured": true
+      },
+      "reverse": {
+        "n": 200000,
+        "seconds": 7.736455,
+        "measured": true
+      },
+      "few_unique": {
+        "n": 200000,
+        "seconds": 6.87074,
+        "measured": true
+      }
+    },
+    "quick_recursive": {
+      "random": {
+        "n": 200000,
+        "seconds": 5.397842,
+        "measured": true
+      },
+      "sorted": {
+        "n": 200000,
+        "seconds": 1.963629,
+        "measured": true
+      },
+      "reverse": {
+        "n": 200000,
+        "seconds": 6.40781,
+        "measured": true
+      },
+      "few_unique": {
+        "n": 200000,
+        "seconds": 5.61334,
+        "measured": true
+      }
+    },
+    "quick_iterative": {
+      "random": {
+        "n": 200000,
+        "seconds": 17.919799,
+        "measured": true
+      },
+      "sorted": {
+        "n": 200000,
+        "seconds": 2.509495,
+        "measured": true
+      },
+      "reverse": {
+        "n": 200000,
+        "seconds": 8.023489,
+        "measured": true
+      },
+      "few_unique": {
+        "n": 200000,
+        "seconds": 8.114675,
+        "measured": true
+      }
+    },
+    "heap": {
+      "random": {
+        "n": 200000,
+        "seconds": 15.528928,
+        "measured": true
+      },
+      "sorted": {
+        "n": 200000,
+        "seconds": 7.372912,
+        "measured": true
+      },
+      "reverse": {
+        "n": 200000,
+        "seconds": 14.121734,
+        "measured": true
+      },
+      "few_unique": {
+        "n": 200000,
+        "seconds": 8.52455,
+        "measured": true
+      }
+    },
+    "shell": {
+      "random": {
+        "n": 200000,
+        "seconds": 8.607138,
+        "measured": true
+      },
+      "sorted": {
+        "n": 200000,
+        "seconds": 4.176574,
+        "measured": true
+      },
+      "reverse": {
+        "n": 200000,
+        "seconds": 6.187503,
+        "measured": true
+      },
+      "few_unique": {
+        "n": 200000,
+        "seconds": 11.68671,
+        "measured": true
+      }
+    },
+    "timsort_like": {
+      "random": {
+        "n": 200000,
+        "seconds": 6.018745,
+        "measured": true
+      },
+      "sorted": {
+        "n": 200000,
+        "seconds": 0.60101,
+        "measured": true
+      },
+      "reverse": {
+        "n": 200000,
+        "seconds": 3.105886,
+        "measured": true
+      },
+      "few_unique": {
+        "n": 200000,
+        "seconds": 4.271189,
+        "measured": true
+      }
+    },
+    "radix": {
+      "random": {
+        "n": 200000,
+        "seconds": 3.214076,
+        "measured": true
+      },
+      "sorted": {
+        "n": 200000,
+        "seconds": 2.287001,
+        "measured": true
+      },
+      "reverse": {
+        "n": 200000,
+        "seconds": 3.709478,
+        "measured": true
+      },
+      "few_unique": {
+        "n": 200000,
+        "seconds": 0.236149,
+        "measured": true
+      }
+    },
+    "bucket": {
+      "random": {
+        "n": 200000,
+        "seconds": 6.767551,
+        "measured": true
+      },
+      "sorted": {
+        "n": 200000,
+        "seconds": 2.887448,
+        "measured": true
+      },
+      "reverse": {
+        "n": 200000,
+        "seconds": 1.401532,
+        "measured": true
+      },
+      "few_unique": {
+        "n": 200000,
+        "seconds": 2.074845,
+        "measured": true
+      }
+    },
+    "builtin_sorted (baseline)": {
+      "random": {
+        "n": 200000,
+        "seconds": 0.62072,
+        "measured": true
+      },
+      "sorted": {
+        "n": 200000,
+        "seconds": 0.030209,
+        "measured": true
+      },
+      "reverse": {
+        "n": 200000,
+        "seconds": 0.010141,
+        "measured": true
+      },
+      "few_unique": {
+        "n": 200000,
+        "seconds": 0.406883,
+        "measured": true
+      }
+    },
+    "counting (bounded range)": {
+      "random": {
+        "n": 200000,
+        "seconds": 2.327616,
+        "measured": true,
+        "note": "values in [0, n); k=O(n) as counting sort requires"
+      },
+      "sorted": {
+        "n": 200000,
+        "seconds": 1.826042,
+        "measured": true,
+        "note": "values in [0, n); k=O(n) as counting sort requires"
+      },
+      "reverse": {
+        "n": 200000,
+        "seconds": 1.106025,
+        "measured": true,
+        "note": "values in [0, n); k=O(n) as counting sort requires"
+      },
+      "few_unique": {
+        "n": 200000,
+        "seconds": 0.974454,
+        "measured": true,
+        "note": "values in [0, n); k=O(n) as counting sort requires"
+      }
+    },
+    "bubble (naive baseline)": {
+      "random": {
+        "n": 4000,
+        "seconds": 18.51639,
+        "measured": true,
+        "projected_seconds_at_n_large": 46290.976,
+        "projection": "quadratic x2500 (4,000 -> 200,000); not measured: Theta(n^2) at 200k is hours"
+      },
+      "sorted": {
+        "n": 4000,
+        "seconds": 0.075183,
+        "measured": true,
+        "projected_seconds_at_n_large": 187.958,
+        "projection": "quadratic x2500 (4,000 -> 200,000); not measured: Theta(n^2) at 200k is hours"
+      },
+      "reverse": {
+        "n": 4000,
+        "seconds": 20.606866,
+        "measured": true,
+        "projected_seconds_at_n_large": 51517.166,
+        "projection": "quadratic x2500 (4,000 -> 200,000); not measured: Theta(n^2) at 200k is hours"
+      },
+      "few_unique": {
+        "n": 4000,
+        "seconds": 9.80146,
+        "measured": true,
+        "projected_seconds_at_n_large": 24503.649,
+        "projection": "quadratic x2500 (4,000 -> 200,000); not measured: Theta(n^2) at 200k is hours"
+      },
+      "sorted_at_n_large": {
+        "n": 200000,
+        "seconds": 1.684604,
+        "measured": true,
+        "note": "O(n) on sorted input (early exit / zero inversions)"
+      }
+    },
+    "insertion (naive baseline)": {
+      "random": {
+        "n": 4000,
+        "seconds": 6.680928,
+        "measured": true,
+        "projected_seconds_at_n_large": 16702.32,
+        "projection": "quadratic x2500 (4,000 -> 200,000); not measured: Theta(n^2) at 200k is hours"
+      },
+      "sorted": {
+        "n": 4000,
+        "seconds": 0.00779,
+        "measured": true,
+        "projected_seconds_at_n_large": 19.475,
+        "projection": "quadratic x2500 (4,000 -> 200,000); not measured: Theta(n^2) at 200k is hours"
+      },
+      "reverse": {
+        "n": 4000,
+        "seconds": 17.26611,
+        "measured": true,
+        "projected_seconds_at_n_large": 43165.276,
+        "projection": "quadratic x2500 (4,000 -> 200,000); not measured: Theta(n^2) at 200k is hours"
+      },
+      "few_unique": {
+        "n": 4000,
+        "seconds": 3.10419,
+        "measured": true,
+        "projected_seconds_at_n_large": 7760.475,
+        "projection": "quadratic x2500 (4,000 -> 200,000); not measured: Theta(n^2) at 200k is hours"
+      },
+      "sorted_at_n_large": {
+        "n": 200000,
+        "seconds": 2.178458,
+        "measured": true,
+        "note": "O(n) on sorted input (early exit / zero inversions)"
+      }
+    },
+    "selection (naive baseline)": {
+      "random": {
+        "n": 4000,
+        "seconds": 4.414485,
+        "measured": true,
+        "projected_seconds_at_n_large": 11036.213,
+        "projection": "quadratic x2500 (4,000 -> 200,000); not measured: Theta(n^2) at 200k is hours"
+      },
+      "sorted": {
+        "n": 4000,
+        "seconds": 8.461051,
+        "measured": true,
+        "projected_seconds_at_n_large": 21152.626,
+        "projection": "quadratic x2500 (4,000 -> 200,000); not measured: Theta(n^2) at 200k is hours"
+      },
+      "reverse": {
+        "n": 4000,
+        "seconds": 11.509938,
+        "measured": true,
+        "projected_seconds_at_n_large": 28774.846,
+        "projection": "quadratic x2500 (4,000 -> 200,000); not measured: Theta(n^2) at 200k is hours"
+      },
+      "few_unique": {
+        "n": 4000,
+        "seconds": 5.486154,
+        "measured": true,
+        "projected_seconds_at_n_large": 13715.385,
+        "projection": "quadratic x2500 (4,000 -> 200,000); not measured: Theta(n^2) at 200k is hours"
+      }
+    }
+  },
+  "searching": {
+    "linear (naive baseline)": {
+      "n": 200000,
+      "lookups": 200,
+      "seconds_total": 48.941411,
+      "microseconds_per_lookup": 244707.054,
+      "measured": true,
+      "note": "200 lookups (vs 2,000 for logarithmic searches); per-lookup cost is the comparable figure"
+    },
+    "binary": {
+      "n": 200000,
+      "lookups": 2000,
+      "seconds_total": 0.060072,
+      "microseconds_per_lookup": 30.036,
+      "measured": true
+    },
+    "exponential": {
+      "n": 200000,
+      "lookups": 2000,
+      "seconds_total": 0.016032,
+      "microseconds_per_lookup": 8.016,
+      "measured": true
+    },
+    "interpolation": {
+      "n": 200000,
+      "lookups": 2000,
+      "seconds_total": 0.008776,
+      "microseconds_per_lookup": 4.388,
+      "measured": true
+    },
+    "ternary": {
+      "n": 200000,
+      "lookups": 2000,
+      "seconds_total": 0.070575,
+      "microseconds_per_lookup": 35.287,
+      "measured": true
+    },
+    "jump": {
+      "n": 200000,
+      "lookups": 2000,
+      "seconds_total": 1.011327,
+      "microseconds_per_lookup": 505.664,
+      "measured": true
+    },
+    "fibonacci": {
+      "n": 200000,
+      "lookups": 2000,
+      "seconds_total": 0.020526,
+      "microseconds_per_lookup": 10.263,
+      "measured": true
+    }
+  },
+  "summary_random_distribution": {
+    "distribution": "random",
+    "fastest": {
+      "algorithm": "builtin_sorted (baseline)",
+      "seconds": 0.62072
+    },
+    "slowest": {
+      "algorithm": "quick_iterative",
+      "seconds": 17.919799
+    },
+    "median_seconds": 6.393148
+  },
+  "notes": [
+    "Naive quadratic sorts measured at n_naive with a labelled quadratic projection to n_large; running them at 200k would take hours in Python.",
+    "Counting sort fed bounded-range data (k=O(n)); other sorts fed values in [0, 10^9).",
+    "Every timed result verified against sorted() before timing."
+  ]
+}

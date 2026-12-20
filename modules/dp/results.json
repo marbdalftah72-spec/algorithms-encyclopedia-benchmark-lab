@@ -1,0 +1,148 @@
+{
+  "benchmark": "dp module vs naive recursion / brute force",
+  "seed": 42,
+  "note": "baseline and dp_small timed on the SAME small input; dp_large is an input the baseline cannot finish",
+  "cases": [
+    {
+      "problem": "knapsack_01",
+      "small_input": "n=20, C=100",
+      "baseline_seconds": 2.50501,
+      "dp_small_seconds": 0.000192,
+      "speedup_same_input": 13029.4,
+      "large_input": "n=150, C=8000",
+      "dp_large_seconds": 1.590376,
+      "agree_on_small": true
+    },
+    {
+      "problem": "lcs",
+      "small_input": "|a|=|b|=12",
+      "baseline_seconds": 0.017421,
+      "dp_small_seconds": 2e-05,
+      "speedup_same_input": 879.9,
+      "large_input": "|a|=|b|=600",
+      "dp_large_seconds": 0.097407,
+      "agree_on_small": true
+    },
+    {
+      "problem": "edit_distance",
+      "small_input": "|a|=|b|=10",
+      "baseline_seconds": 0.1881,
+      "dp_small_seconds": 3.9e-05,
+      "speedup_same_input": 4792.6,
+      "large_input": "|a|=|b|=400",
+      "dp_large_seconds": 0.493834,
+      "agree_on_small": true
+    },
+    {
+      "problem": "lis",
+      "small_input": "n=2500 (O(n^2) DP)",
+      "baseline_seconds": 0.979277,
+      "dp_small_seconds": 0.000698,
+      "speedup_same_input": 1402.9,
+      "large_input": "n=200000",
+      "dp_large_seconds": 0.629632,
+      "agree_on_small": true
+    },
+    {
+      "problem": "coin_change_min",
+      "small_input": "amount=24, coins=[1,3,4]",
+      "baseline_seconds": 0.596523,
+      "dp_small_seconds": 9e-06,
+      "speedup_same_input": 65236.5,
+      "large_input": "amount=100000",
+      "dp_large_seconds": 0.395529,
+      "agree_on_small": true
+    },
+    {
+      "problem": "matrix_chain",
+      "small_input": "n=11 matrices",
+      "baseline_seconds": 0.122874,
+      "dp_small_seconds": 9.4e-05,
+      "speedup_same_input": 1310.9,
+      "large_input": "n=120 matrices",
+      "dp_large_seconds": 0.479901,
+      "agree_on_small": true
+    },
+    {
+      "problem": "rod_cutting",
+      "small_input": "n=18",
+      "baseline_seconds": 0.806589,
+      "dp_small_seconds": 2e-05,
+      "speedup_same_input": 39614.4,
+      "large_input": "n=1500",
+      "dp_large_seconds": 1.011076,
+      "agree_on_small": true
+    },
+    {
+      "problem": "tsp_held_karp",
+      "small_input": "n=8 cities",
+      "baseline_seconds": 0.066035,
+      "dp_small_seconds": 0.000543,
+      "speedup_same_input": 121.6,
+      "large_input": "n=13 cities",
+      "dp_large_seconds": 0.495343,
+      "agree_on_small": true
+    },
+    {
+      "problem": "assignment_bitmask",
+      "small_input": "n=7",
+      "baseline_seconds": 0.089709,
+      "dp_small_seconds": 0.00014,
+      "speedup_same_input": 642.2,
+      "large_input": "n=15",
+      "dp_large_seconds": 0.596921,
+      "agree_on_small": true
+    },
+    {
+      "problem": "floyd_warshall",
+      "small_input": "n=100 dense",
+      "baseline_seconds": 1.005995,
+      "dp_small_seconds": 0.894694,
+      "speedup_same_input": 1.1,
+      "large_input": "n=160 dense",
+      "dp_large_seconds": 2.592338,
+      "agree_on_small": true
+    },
+    {
+      "problem": "digit_dp",
+      "small_input": "n=100000, digit-sum=27",
+      "baseline_seconds": 0.843149,
+      "dp_small_seconds": 0.000214,
+      "speedup_same_input": 3942.1,
+      "large_input": "n=10^18, digit-sum=81",
+      "dp_large_seconds": 0.013623,
+      "agree_on_small": true
+    },
+    {
+      "problem": "kadane_max",
+      "small_input": "n=1000",
+      "baseline_seconds": 0.576302,
+      "dp_small_seconds": 6.9e-05,
+      "speedup_same_input": 8304.8,
+      "large_input": "n=1000000",
+      "dp_large_seconds": 1.072759,
+      "agree_on_small": true
+    },
+    {
+      "problem": "longest_palindrome",
+      "small_input": "n=400 (interval DP)",
+      "baseline_seconds": 0.199511,
+      "dp_small_seconds": 0.000462,
+      "speedup_same_input": 431.7,
+      "large_input": "n=100000 (Manacher)",
+      "dp_large_seconds": 1.60636,
+      "agree_on_small": true
+    },
+    {
+      "problem": "tree_diameter",
+      "small_input": "path n=300 (all-pairs BFS)",
+      "baseline_seconds": 0.116631,
+      "dp_small_seconds": 0.000677,
+      "speedup_same_input": 172.2,
+      "large_input": "path n=100000",
+      "dp_large_seconds": 1.711656,
+      "agree_on_small": true
+    }
+  ],
+  "all_agree_on_small": true
+}

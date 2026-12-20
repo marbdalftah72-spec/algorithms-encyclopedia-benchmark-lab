@@ -1,0 +1,205 @@
+{
+  "ops_per_structure": 200000,
+  "python": "3.12.3",
+  "results": [
+    {
+      "name": "segment_tree range_add/sum n=4096",
+      "ops": 200000,
+      "seconds": 70.9267,
+      "per_op_us": 354.633,
+      "naive_ops": 2000,
+      "naive_seconds": 0.4731,
+      "naive_per_op_us": 236.533,
+      "speedup_per_op": 0.67,
+      "note": ""
+    },
+    {
+      "name": "fenwick add/range_sum n=4096",
+      "ops": 200000,
+      "seconds": 2.9003,
+      "per_op_us": 14.501,
+      "naive_ops": 2000,
+      "naive_seconds": 0.0366,
+      "naive_per_op_us": 18.318,
+      "speedup_per_op": 1.26,
+      "note": ""
+    },
+    {
+      "name": "sparse_table rmq_min n=4096",
+      "ops": 200000,
+      "seconds": 1.6074,
+      "per_op_us": 8.037,
+      "naive_ops": 20000,
+      "naive_seconds": 5.5144,
+      "naive_per_op_us": 275.722,
+      "speedup_per_op": 34.31,
+      "note": ""
+    },
+    {
+      "name": "dsu union n=5000",
+      "ops": 200000,
+      "seconds": 0.3865,
+      "per_op_us": 1.933,
+      "naive_ops": 500,
+      "naive_seconds": 0.4958,
+      "naive_per_op_us": 991.677,
+      "speedup_per_op": 513.15,
+      "note": ""
+    },
+    {
+      "name": "binary_heap push+pop (2 ops/value)",
+      "ops": 400000,
+      "seconds": 20.1805,
+      "per_op_us": 50.451,
+      "naive_ops": 40000,
+      "naive_seconds": 0.3302,
+      "naive_per_op_us": 8.255,
+      "speedup_per_op": 0.16,
+      "note": ""
+    },
+    {
+      "name": "indexed_heap decrease_key n=50000",
+      "ops": 200000,
+      "seconds": 7.2754,
+      "per_op_us": 36.377,
+      "naive_ops": 200,
+      "naive_seconds": 3.125,
+      "naive_per_op_us": 15624.843,
+      "speedup_per_op": 429.52,
+      "note": "naive = min() scan per Dijkstra extraction"
+    },
+    {
+      "name": "treap insert/lookup",
+      "ops": 200000,
+      "seconds": 28.2695,
+      "per_op_us": 141.348,
+      "naive_ops": 20000,
+      "naive_seconds": 0.5148,
+      "naive_per_op_us": 25.741,
+      "speedup_per_op": 0.18,
+      "note": ""
+    },
+    {
+      "name": "avl insert/lookup",
+      "ops": 200000,
+      "seconds": 15.1951,
+      "per_op_us": 75.975,
+      "naive_ops": 20000,
+      "naive_seconds": 0.0832,
+      "naive_per_op_us": 4.162,
+      "speedup_per_op": 0.05,
+      "note": ""
+    },
+    {
+      "name": "red_black insert/lookup",
+      "ops": 200000,
+      "seconds": 8.5065,
+      "per_op_us": 42.533,
+      "naive_ops": 20000,
+      "naive_seconds": 0.2947,
+      "naive_per_op_us": 14.734,
+      "speedup_per_op": 0.35,
+      "note": ""
+    },
+    {
+      "name": "btree_t8 insert/lookup",
+      "ops": 200000,
+      "seconds": 8.5862,
+      "per_op_us": 42.931,
+      "naive_ops": 20000,
+      "naive_seconds": 0.3302,
+      "naive_per_op_us": 16.511,
+      "speedup_per_op": 0.38,
+      "note": ""
+    },
+    {
+      "name": "skip_list insert/lookup",
+      "ops": 200000,
+      "seconds": 16.5045,
+      "per_op_us": 82.522,
+      "naive_ops": 20000,
+      "naive_seconds": 0.5936,
+      "naive_per_op_us": 29.678,
+      "speedup_per_op": 0.36,
+      "note": ""
+    },
+    {
+      "name": "trie count_prefix (20k words)",
+      "ops": 200000,
+      "seconds": 0.5018,
+      "per_op_us": 2.509,
+      "naive_ops": 50,
+      "naive_seconds": 0.4866,
+      "naive_per_op_us": 9732.0,
+      "speedup_per_op": 3878.84,
+      "note": ""
+    },
+    {
+      "name": "hash_chaining put/get",
+      "ops": 200000,
+      "seconds": 17.6826,
+      "per_op_us": 88.413,
+      "naive_ops": 2000,
+      "naive_seconds": 0.3154,
+      "naive_per_op_us": 157.709,
+      "speedup_per_op": 1.78,
+      "note": ""
+    },
+    {
+      "name": "hash_open_addressing put/get",
+      "ops": 200000,
+      "seconds": 1.2615,
+      "per_op_us": 6.308,
+      "naive_ops": 2000,
+      "naive_seconds": 0.0994,
+      "naive_per_op_us": 49.71,
+      "speedup_per_op": 7.88,
+      "note": ""
+    },
+    {
+      "name": "ring_deque both-ends (4 ops/iter, ~empty)",
+      "ops": 800000,
+      "seconds": 0.4818,
+      "per_op_us": 0.602,
+      "naive_ops": 80000,
+      "naive_seconds": 1.4222,
+      "naive_per_op_us": 17.777,
+      "speedup_per_op": 29.52,
+      "note": "naive list held at 50k elements; ring stays small"
+    },
+    {
+      "name": "lru_cache get/put cap=1000",
+      "ops": 200000,
+      "seconds": 0.4061,
+      "per_op_us": 2.03,
+      "naive_ops": 20000,
+      "naive_seconds": 0.0888,
+      "naive_per_op_us": 4.439,
+      "speedup_per_op": 2.19,
+      "note": ""
+    },
+    {
+      "name": "bloom add+contains (2 ops/item)",
+      "ops": 400000,
+      "seconds": 7.2852,
+      "per_op_us": 18.213,
+      "naive_ops": 400000,
+      "naive_seconds": 0.1384,
+      "naive_per_op_us": 0.346,
+      "speedup_per_op": 0.02,
+      "note": "exact set baseline; bloom 1917012 bits, k=7, hits=200000"
+    },
+    {
+      "name": "interval_tree overlap (50k intervals)",
+      "ops": 200000,
+      "seconds": 17.0095,
+      "per_op_us": 85.047,
+      "naive_ops": 50,
+      "naive_seconds": 0.8826,
+      "naive_per_op_us": 17651.579,
+      "speedup_per_op": 207.55,
+      "note": ""
+    }
+  ],
+  "note": "Absolute times inflated by heavy shared-CPU contention during the run (parallel modules on 1.5 cores, load up to ~8); naive baselines ran fewer ops (naive_ops) on the same data and are compared per-op. Re-run bench.py on an idle machine for clean numbers."
+}

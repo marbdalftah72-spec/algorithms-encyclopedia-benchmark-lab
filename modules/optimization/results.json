@@ -1,0 +1,180 @@
+{
+  "module": "8/8 optimization",
+  "note": "All values measured at run time; seeded instances.",
+  "continuous": {
+    "rosenbrock/vanilla_gd": {
+      "fun": 0.0036271375470905893,
+      "x": [
+        0.9398260387603975,
+        0.8830233446769815
+      ],
+      "iterations": 5000,
+      "seconds": 0.0951
+    },
+    "rosenbrock/momentum": {
+      "fun": 1.246934681599639e-12,
+      "x": [
+        0.9999988842306775,
+        0.9999977639977364
+      ],
+      "iterations": 3068,
+      "seconds": 0.0863
+    },
+    "rosenbrock/adam": {
+      "fun": 1.112058862239995e-12,
+      "x": [
+        0.9999989460739501,
+        0.9999978885452024
+      ],
+      "iterations": 1033,
+      "seconds": 0.0065
+    },
+    "rosenbrock/newton": {
+      "fun": 0.0,
+      "x": [
+        1.0,
+        1.0
+      ],
+      "iterations": 22,
+      "seconds": 0.0009
+    },
+    "rosenbrock/nelder_mead": {
+      "fun": 1.2868293516417755e-26,
+      "x": [
+        0.9999999999999933,
+        0.9999999999999754
+      ],
+      "iterations": 146,
+      "seconds": 0.0016
+    },
+    "rosenbrock/hill_climbing": {
+      "fun": 1.6677074125310083e-22,
+      "x": [
+        1.000000000012907,
+        1.0000000000257716
+      ],
+      "iterations": 4960,
+      "seconds": 0.0116
+    },
+    "rosenbrock/random_search_baseline": {
+      "fun": 0.003475486888739815,
+      "iterations": 20000,
+      "seconds": 0.0855
+    },
+    "rastrigin5d/pso": {
+      "fun": 1.9899181141865796,
+      "seconds": 0.8185
+    },
+    "rastrigin5d/adam_from_2.5": {
+      "fun": 19.89915595277044,
+      "seconds": 0.0033
+    }
+  },
+  "tsp": {
+    "n_cities": 30,
+    "seed": 11,
+    "random_best_of_200": {
+      "length": 1350.8567365726042,
+      "seconds": 0.0043
+    },
+    "nearest_neighbour": {
+      "length": 596.7735373344391,
+      "seconds": 0.0001
+    },
+    "hill_climbing_2opt_x10": {
+      "length": 483.5497837795257,
+      "seconds": 0.005,
+      "improvement_vs_random_pct": 64.2
+    },
+    "simulated_annealing": {
+      "length": 483.5497837795256,
+      "seconds": 0.6525,
+      "improvement_vs_random_pct": 64.2
+    },
+    "genetic_algorithm": {
+      "length": 491.19700419172,
+      "seconds": 1.93,
+      "improvement_vs_random_pct": 63.6
+    },
+    "ant_colony": {
+      "length": 484.485939764693,
+      "seconds": 0.687,
+      "improvement_vs_random_pct": 64.1
+    },
+    "tabu_search": {
+      "length": 483.54978377952534,
+      "seconds": 0.2183,
+      "improvement_vs_random_pct": 64.2
+    },
+    "exact_n11": {
+      "brute_force_length": 272.14426586814346,
+      "brute_force_seconds": 0.3763,
+      "branch_and_bound_length": 272.14426586814346,
+      "branch_and_bound_seconds": 0.0988,
+      "branch_and_bound_nodes": 5034,
+      "agree": true
+    }
+  },
+  "knapsack": {
+    "n_items": 60,
+    "capacity": 300,
+    "seed": 5,
+    "random_best_of_2000": {
+      "value": 750,
+      "seconds": 0.0963
+    },
+    "greedy": {
+      "value": 941.0,
+      "seconds": 0.0001
+    },
+    "genetic_algorithm": {
+      "value": 941,
+      "seconds": 1.0975
+    },
+    "branch_and_bound_exact": {
+      "value": 942.0,
+      "nodes": 100,
+      "seconds": 0.0003
+    }
+  },
+  "subset_sum": {
+    "n34_meet_in_the_middle": {
+      "exact": true,
+      "seconds": 6.0334
+    },
+    "n22_brute_force_seconds": 8.2695,
+    "n22_meet_in_the_middle_seconds": 0.0048
+  },
+  "games_and_backtracking": {
+    "tictactoe_alpha_beta": {
+      "nodes": 20866,
+      "seconds": 0.2849
+    },
+    "tictactoe_plain_minimax": {
+      "nodes": 549946,
+      "seconds": 6.9987
+    },
+    "alpha_beta_node_reduction_x": 26.4,
+    "connect4_depth6_first_move": {
+      "column": 3,
+      "nodes": 2131,
+      "seconds": 1.6099
+    },
+    "n_queens_12_count": {
+      "count": 14200,
+      "seconds": 4.496
+    },
+    "sudoku_hard": {
+      "solved": true,
+      "seconds": 11.1306
+    },
+    "simplex_textbook": {
+      "objective": 36.0,
+      "x": [
+        2.0,
+        6.0
+      ],
+      "seconds": 0.0001
+    }
+  }
+}

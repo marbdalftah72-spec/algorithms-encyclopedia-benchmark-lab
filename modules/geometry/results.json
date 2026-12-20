@@ -1,0 +1,65 @@
+{
+  "seed": 20261218,
+  "n_full": 50000,
+  "distribution": "uniform in unit square",
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-57-generic-x86_64-with-glibc2.39",
+  "hull": {
+    "andrew_monotone_chain": {
+      "seconds_best_of_3": 1.9711076359999424,
+      "hull_vertices": 29,
+      "complexity": "O(n log n)"
+    },
+    "graham_scan": {
+      "seconds_best_of_3": 2.7873833530011325,
+      "hull_vertices": 29,
+      "complexity": "O(n log n)"
+    },
+    "jarvis_march": {
+      "seconds_best_of_3": 15.263206121999247,
+      "hull_vertices": 29,
+      "complexity": "O(n h)"
+    }
+  },
+  "closest_pair": {
+    "divide_and_conquer": {
+      "seconds_best_of_3": 4.670354334999502,
+      "distance": 1.1372025507794113e-05,
+      "pair": [
+        [
+          0.6522243396120067,
+          0.5966708352213572
+        ],
+        [
+          0.6522265801598859,
+          0.5966819843428182
+        ]
+      ],
+      "complexity": "O(n log n)"
+    }
+  },
+  "naive_baselines": {
+    "closest_pair_bruteforce": {
+      "subset_n": 2000,
+      "seconds_measured_on_subset": 2.0065203350004595,
+      "distance_on_subset": 0.0001731400843808932,
+      "fast_seconds_on_same_subset": 0.02421001500079001,
+      "extrapolated_seconds_at_50k_quadratic": 1254.0752093752872,
+      "complexity": "O(n^2)",
+      "note": "50k figure is a quadratic extrapolation, not measured; the naive scan would need ~1.25e9 pair checks at 50k."
+    },
+    "hull_supporting_line_oracle": {
+      "subset_n": 200,
+      "seconds_measured_on_subset": 0.9993093359989871,
+      "fast_seconds_on_same_subset": 0.0005122580005263444,
+      "extrapolated_seconds_at_50k_cubic": 15614208.374984173,
+      "complexity": "O(n^3)",
+      "note": "50k figure is a cubic extrapolation, not measured."
+    }
+  },
+  "correctness": {
+    "hull_algorithms_agree_on_50k": true,
+    "closest_pair_agrees_on_subset": true,
+    "hull_agrees_on_subset": true
+  }
+}

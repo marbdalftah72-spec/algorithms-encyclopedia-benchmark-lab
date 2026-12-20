@@ -1,0 +1,256 @@
+{
+  "text_size_chars": 1000000,
+  "repeats_median_of": 3,
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-57-generic-x86_64-with-glibc2.39",
+  "corpora": {
+    "random_abcd": {
+      "patterns": {
+        "abcab": {
+          "pattern_length": 5,
+          "matches": 951,
+          "algorithms": {
+            "naive": {
+              "seconds": 1.900164,
+              "speedup_vs_naive": 1.0
+            },
+            "kmp": {
+              "seconds": 0.493276,
+              "speedup_vs_naive": 3.852
+            },
+            "z_algorithm": {
+              "seconds": 1.297174,
+              "speedup_vs_naive": 1.465
+            },
+            "rabin_karp": {
+              "seconds": 2.329641,
+              "speedup_vs_naive": 0.816
+            },
+            "boyer_moore_horspool": {
+              "seconds": 0.496957,
+              "speedup_vs_naive": 3.824
+            },
+            "double_hash": {
+              "seconds": 0.491555,
+              "index_build_seconds": 6.417531,
+              "speedup_vs_naive": 3.866
+            }
+          }
+        },
+        "abcdabcdab": {
+          "pattern_length": 10,
+          "matches": 150,
+          "algorithms": {
+            "naive": {
+              "seconds": 0.421713,
+              "speedup_vs_naive": 1.0
+            },
+            "kmp": {
+              "seconds": 0.32453,
+              "speedup_vs_naive": 1.299
+            },
+            "z_algorithm": {
+              "seconds": 0.984655,
+              "speedup_vs_naive": 0.428
+            },
+            "rabin_karp": {
+              "seconds": 0.98999,
+              "speedup_vs_naive": 0.426
+            },
+            "boyer_moore_horspool": {
+              "seconds": 0.286843,
+              "speedup_vs_naive": 1.47
+            },
+            "double_hash": {
+              "seconds": 0.888826,
+              "index_build_seconds": 6.417531,
+              "speedup_vs_naive": 0.474
+            }
+          }
+        },
+        "abcdabcdabcdabcdabca": {
+          "pattern_length": 20,
+          "matches": 50,
+          "algorithms": {
+            "naive": {
+              "seconds": 0.386564,
+              "speedup_vs_naive": 1.0
+            },
+            "kmp": {
+              "seconds": 0.302761,
+              "speedup_vs_naive": 1.277
+            },
+            "z_algorithm": {
+              "seconds": 2.008866,
+              "speedup_vs_naive": 0.192
+            },
+            "rabin_karp": {
+              "seconds": 1.378903,
+              "speedup_vs_naive": 0.28
+            },
+            "boyer_moore_horspool": {
+              "seconds": 0.316519,
+              "speedup_vs_naive": 1.221
+            },
+            "double_hash": {
+              "seconds": 0.503786,
+              "index_build_seconds": 6.417531,
+              "speedup_vs_naive": 0.767
+            }
+          }
+        }
+      },
+      "aho_corasick_all_patterns": {
+        "seconds": 0.922733,
+        "total_matches": 1151,
+        "patterns": [
+          "abcab",
+          "abcdabcdab",
+          "abcdabcdabcdabcdabca"
+        ]
+      },
+      "suffix_array": {
+        "index_text_chars": 50000,
+        "index_build_seconds": 3.581633,
+        "queries": {
+          "abcab": {
+            "seconds": 2.3e-05,
+            "matches": 52
+          },
+          "abcdabcdab": {
+            "seconds": 1e-05,
+            "matches": 6
+          },
+          "abcdabcdabcdabcdabca": {
+            "seconds": 9e-06,
+            "matches": 2
+          }
+        }
+      }
+    },
+    "english_like": {
+      "patterns": {
+        "string": {
+          "pattern_length": 6,
+          "matches": 5030,
+          "algorithms": {
+            "naive": {
+              "seconds": 0.575923,
+              "speedup_vs_naive": 1.0
+            },
+            "kmp": {
+              "seconds": 0.301371,
+              "speedup_vs_naive": 1.911
+            },
+            "z_algorithm": {
+              "seconds": 1.29348,
+              "speedup_vs_naive": 0.445
+            },
+            "rabin_karp": {
+              "seconds": 2.02308,
+              "speedup_vs_naive": 0.285
+            },
+            "boyer_moore_horspool": {
+              "seconds": 0.203702,
+              "speedup_vs_naive": 2.827
+            },
+            "double_hash": {
+              "seconds": 0.604217,
+              "index_build_seconds": 4.302987,
+              "speedup_vs_naive": 0.953
+            }
+          }
+        },
+        "algorithm": {
+          "pattern_length": 9,
+          "matches": 5054,
+          "algorithms": {
+            "naive": {
+              "seconds": 0.69086,
+              "speedup_vs_naive": 1.0
+            },
+            "kmp": {
+              "seconds": 0.590654,
+              "speedup_vs_naive": 1.17
+            },
+            "z_algorithm": {
+              "seconds": 1.49602,
+              "speedup_vs_naive": 0.462
+            },
+            "rabin_karp": {
+              "seconds": 2.488975,
+              "speedup_vs_naive": 0.278
+            },
+            "boyer_moore_horspool": {
+              "seconds": 0.317858,
+              "speedup_vs_naive": 2.173
+            },
+            "double_hash": {
+              "seconds": 0.463273,
+              "index_build_seconds": 4.302987,
+              "speedup_vs_naive": 1.491
+            }
+          }
+        },
+        "suffix automaton": {
+          "pattern_length": 16,
+          "matches": 172,
+          "algorithms": {
+            "naive": {
+              "seconds": 0.493671,
+              "speedup_vs_naive": 1.0
+            },
+            "kmp": {
+              "seconds": 0.211075,
+              "speedup_vs_naive": 2.339
+            },
+            "z_algorithm": {
+              "seconds": 0.783467,
+              "speedup_vs_naive": 0.63
+            },
+            "rabin_karp": {
+              "seconds": 1.192259,
+              "speedup_vs_naive": 0.414
+            },
+            "boyer_moore_horspool": {
+              "seconds": 0.077064,
+              "speedup_vs_naive": 6.406
+            },
+            "double_hash": {
+              "seconds": 0.596084,
+              "index_build_seconds": 4.302987,
+              "speedup_vs_naive": 0.828
+            }
+          }
+        }
+      },
+      "aho_corasick_all_patterns": {
+        "seconds": 0.689177,
+        "total_matches": 10256,
+        "patterns": [
+          "string",
+          "algorithm",
+          "suffix automaton"
+        ]
+      },
+      "suffix_array": {
+        "index_text_chars": 50000,
+        "index_build_seconds": 1.994277,
+        "queries": {
+          "string": {
+            "seconds": 3.2e-05,
+            "matches": 270
+          },
+          "algorithm": {
+            "seconds": 3.1e-05,
+            "matches": 254
+          },
+          "suffix automaton": {
+            "seconds": 1e-05,
+            "matches": 12
+          }
+        }
+      }
+    }
+  }
+}

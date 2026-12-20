@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="562" viewBox="0 0 352 562" role="img" aria-label="Aho-Corasick trie for [&#x27;he&#x27;, &#x27;she&#x27;, &#x27;his&#x27;, &#x27;hers&#x27;]">
+<defs>
+<marker id="ac-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#225"/></marker>
+<marker id="ac-fail-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+</defs>
+<text x="176.0" y="30" text-anchor="middle" font-size="16" font-weight="bold">Aho-Corasick trie for &#x27;he&#x27;, &#x27;she&#x27;, &#x27;his&#x27;, &#x27;hers&#x27;</text>
+<path d="M64.0,256 Q70.0,160.0 179.0,64" fill="none" stroke="#c0392b" stroke-width="1.4" stroke-dasharray="5,4" opacity="0.75" marker-end="url(#ac-fail-arrow)"/>
+<path d="M248.0,256 Q124.0,208.0 110.0,160" fill="none" stroke="#c0392b" stroke-width="1.4" stroke-dasharray="5,4" opacity="0.75" marker-end="url(#ac-fail-arrow)"/>
+<path d="M248,352 Q94.0,304.0 64.0,256" fill="none" stroke="#c0392b" stroke-width="1.4" stroke-dasharray="5,4" opacity="0.75" marker-end="url(#ac-fail-arrow)"/>
+<path d="M156.0,256 Q130.0,160.0 179.0,64" fill="none" stroke="#c0392b" stroke-width="1.4" stroke-dasharray="5,4" opacity="0.75" marker-end="url(#ac-fail-arrow)"/>
+<path d="M156,352 Q154.0,256.0 248.0,160" fill="none" stroke="#c0392b" stroke-width="1.4" stroke-dasharray="5,4" opacity="0.75" marker-end="url(#ac-fail-arrow)"/>
+<path d="M64.0,352 Q70.0,208.0 179.0,64" fill="none" stroke="#c0392b" stroke-width="1.4" stroke-dasharray="5,4" opacity="0.75" marker-end="url(#ac-fail-arrow)"/>
+<path d="M64,448 Q94.0,304.0 248.0,160" fill="none" stroke="#c0392b" stroke-width="1.4" stroke-dasharray="5,4" opacity="0.75" marker-end="url(#ac-fail-arrow)"/>
+<line x1="164.9927348443382" y1="83.48836891222513" x2="124.00726515566181" y2="140.51163108777487" stroke="#225" stroke-width="2" marker-end="url(#ac-arrow)"/>
+<text x="152.5" y="112.0" font-size="14" fill="#225">h</text>
+<line x1="193.0072651556618" y1="83.48836891222513" x2="233.9927348443382" y2="140.51163108777487" stroke="#225" stroke-width="2" marker-end="url(#ac-arrow)"/>
+<text x="221.5" y="112.0" font-size="14" fill="#225">s</text>
+<line x1="99.62911566966673" y1="181.64358468939116" x2="74.37088433033327" y2="234.35641531060884" stroke="#225" stroke-width="2" marker-end="url(#ac-arrow)"/>
+<text x="95.0" y="208.0" font-size="14" fill="#225">e</text>
+<line x1="120.37088433033327" y1="181.64358468939116" x2="145.62911566966673" y2="234.35641531060884" stroke="#225" stroke-width="2" marker-end="url(#ac-arrow)"/>
+<text x="141.0" y="208.0" font-size="14" fill="#225">i</text>
+<line x1="64.0" y1="280.0" x2="64.0" y2="328.0" stroke="#225" stroke-width="2" marker-end="url(#ac-arrow)"/>
+<text x="72.0" y="304.0" font-size="14" fill="#225">r</text>
+<line x1="248.0" y1="184.0" x2="248.0" y2="232.0" stroke="#225" stroke-width="2" marker-end="url(#ac-arrow)"/>
+<text x="256.0" y="208.0" font-size="14" fill="#225">h</text>
+<line x1="248.0" y1="280.0" x2="248.0" y2="328.0" stroke="#225" stroke-width="2" marker-end="url(#ac-arrow)"/>
+<text x="256.0" y="304.0" font-size="14" fill="#225">e</text>
+<line x1="156.0" y1="280.0" x2="156.0" y2="328.0" stroke="#225" stroke-width="2" marker-end="url(#ac-arrow)"/>
+<text x="164.0" y="304.0" font-size="14" fill="#225">s</text>
+<line x1="64.0" y1="376.0" x2="64.0" y2="424.0" stroke="#225" stroke-width="2" marker-end="url(#ac-arrow)"/>
+<text x="72.0" y="400.0" font-size="14" fill="#225">s</text>
+<circle cx="179.0" cy="64" r="24" fill="#eaf2f8" stroke="#225" stroke-width="2"/>
+<text x="179.0" y="69" text-anchor="middle" font-size="13" font-weight="bold">ε</text>
+<circle cx="110.0" cy="160" r="24" fill="#eaf2f8" stroke="#225" stroke-width="2"/>
+<text x="110.0" y="165" text-anchor="middle" font-size="13" font-weight="bold">h</text>
+<circle cx="64.0" cy="256" r="24" fill="#d5f5e3" stroke="#225" stroke-width="2"/>
+<circle cx="64.0" cy="256" r="19" fill="none" stroke="#225" stroke-width="1.4"/>
+<text x="64.0" y="261" text-anchor="middle" font-size="13" font-weight="bold">he</text>
+<text x="64.0" y="296" text-anchor="middle" font-size="11" fill="#1e8449">output &#x27;he&#x27;</text>
+<circle cx="248.0" cy="160" r="24" fill="#eaf2f8" stroke="#225" stroke-width="2"/>
+<text x="248.0" y="165" text-anchor="middle" font-size="13" font-weight="bold">s</text>
+<circle cx="248.0" cy="256" r="24" fill="#eaf2f8" stroke="#225" stroke-width="2"/>
+<text x="248.0" y="261" text-anchor="middle" font-size="13" font-weight="bold">sh</text>
+<circle cx="248" cy="352" r="24" fill="#d5f5e3" stroke="#225" stroke-width="2"/>
+<circle cx="248" cy="352" r="19" fill="none" stroke="#225" stroke-width="1.4"/>
+<text x="248" y="357" text-anchor="middle" font-size="13" font-weight="bold">she</text>
+<text x="248" y="392" text-anchor="middle" font-size="11" fill="#1e8449">output &#x27;she&#x27;</text>
+<circle cx="156.0" cy="256" r="24" fill="#eaf2f8" stroke="#225" stroke-width="2"/>
+<text x="156.0" y="261" text-anchor="middle" font-size="13" font-weight="bold">hi</text>
+<circle cx="156" cy="352" r="24" fill="#d5f5e3" stroke="#225" stroke-width="2"/>
+<circle cx="156" cy="352" r="19" fill="none" stroke="#225" stroke-width="1.4"/>
+<text x="156" y="357" text-anchor="middle" font-size="13" font-weight="bold">his</text>
+<text x="156" y="392" text-anchor="middle" font-size="11" fill="#1e8449">output &#x27;his&#x27;</text>
+<circle cx="64.0" cy="352" r="24" fill="#eaf2f8" stroke="#225" stroke-width="2"/>
+<text x="64.0" y="357" text-anchor="middle" font-size="13" font-weight="bold">her</text>
+<circle cx="64" cy="448" r="24" fill="#d5f5e3" stroke="#225" stroke-width="2"/>
+<circle cx="64" cy="448" r="19" fill="none" stroke="#225" stroke-width="1.4"/>
+<text x="64" y="453" text-anchor="middle" font-size="13" font-weight="bold">hers</text>
+<text x="64" y="488" text-anchor="middle" font-size="11" fill="#1e8449">output &#x27;hers&#x27;</text>
+<text x="176.0" y="550" text-anchor="middle" font-size="12" fill="#555">green double circle: pattern ends here; dashed red: failure link (depth-1 root links omitted)</text>
+</svg>
