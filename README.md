@@ -170,3 +170,18 @@ figure. Methodology and caveats are documented per module.
 ## License
 
 [MIT](LICENSE) © 2026 Ammar Studio
+
+
+---
+
+## 🖼️ Project Snapshot
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=160&section=header&text=Algorithms%20Encyclopedia&fontSize=36&fontColor=ffffff&animation=fadeIn" alt="Algorithms Encyclopedia cover" width="100%" />
+
+<a href="https://github.com/marbdalftah72-spec/algorithms-encyclopedia-benchmark-lab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=algorithms-encyclopedia-benchmark-lab&theme=tokyonight&hide_border=true" alt="Algorithms Encyclopedia card" /></a>
+
+**[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/)**
+
+</div>
